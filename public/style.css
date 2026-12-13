@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box, .billbox {
+  width: 100%;
+  max-width: 340px;
+  padding: 28px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+h1 {
+  text-align:center;
+  margin:0 0 24px;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+input {
+  padding: 8px;
+  border: 1px solid #aaa;
+  font-size: 1rem;
+}
+input[name="student"] {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 24px;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #ccc;
+  color: #666;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.item label {
+  margin: 0;
+}
+.item input {
+  width: 70px;
+  text-align: center;
+}
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+a {
+  color: #333;
+}
+.billbox {
+  text-align: center;
+}
+.billbox .student {
+  color: #666;
+  margin-top: -10px;
+  margin-bottom: 24px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  text-align: left;
+}
+.row.line {
+  border-top: 1px solid #ccc;
+  margin-top: 8px;
+}
+.row.total {
+  border-top: 2px solid #222;
+  margin-top: 6px;
+  font-weight: bold;
+  font-size: 1.15rem;
+}
+.saved {
+  color: green;
+  margin-top: 24px;
+}

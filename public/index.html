@@ -4,18 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Canteen</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+    <div class ="box">
     <h1>Geethanjali Canteen</h1>
     <form action="/bill" method="POST">
-    <label>Student name</label>
-    <input name="student" required>
-    <p>Item--Qty</p>
-    <label>Aloo puri Rs.120<input name="item1" type="number" min="0" value="0"></label>
-    <label>Dosa Rs.70<input name="item2" type="number" min="0" value="0"></label> 
-    <label>Pani puri Rs.20<input name="item3" type="number" min="0" value="0"></label>
+        <label for="student">Student name</label>
+        <input id="student" name="student" required>
 
-    <button type ="submit">Generate Bill</button>
+        <div class="head"><span>Item</span><span>Qty</span></div>
+
+        <div class="item">
+            <label for="item1">Aloo puri Rs.120</label>
+            <input id="item1" name="item1" type="number" min="0" value="0">
+        </div>
+        <div class="item">
+            <label for="item2">Dosa Rs.70</label>
+            <input id="item2" name="item2" type="number" min="0" value="0">
+        </div>
+        <div class="item">
+            <label for="item3">Pani puri Rs.20</label>
+            <input id="item3" name="item3" type="number" min="0" value="0">
+        </div>
+
+        <button type="submit">Generate Bill</button>
     </form>
+    </div>
 </body>
 </html>
