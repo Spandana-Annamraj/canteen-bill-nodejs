@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canteen</title>
+</head>
+<body>
+    <h1>Geethanjali Canteen</h1>
+    <form action="/bill" method="POST">
+    <label>Student name</label>
+    <input name="student" required>
+    <p>Item--Qty</p>
+    <label>Aloo puri Rs.120<input name="item1" type="number" min="0" value="0"></label>
+    <label>Dosa Rs.70<input name="item2" type="number" min="0" value="0"></label> 
+    <label>Pani puri Rs.20<input name="item3" type="number" min="0" value="0"></label>
+
+    <button type ="submit">Generate Bill</button>
+    </form>
+</body>
+</html>
